@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5a2a83">
+  <meta name="description" content="Rose Academy - حضانة وتعليم مبكر وأنشطة لتنمية مهارات الأطفال، وبرامج متخصصة للتخاطب وتنمية اللغة.">
+  <title>Rose Academy | نكبر معًا بالحب والتعلّم</title>
+  <style>
+    :root{--purple:#592b83;--purple2:#7545a3;--pink:#f06b9a;--yellow:#ffd45e;--ink:#29243a;--muted:#716b7d;--cream:#fffaf5;--mint:#e9f8f1;--line:#eee7f2}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+    a{color:inherit;text-decoration:none} img{display:block;max-width:100%} .container{width:min(1160px,92%);margin:auto}
+    .topline{background:var(--purple);color:#fff;text-align:center;padding:7px 12px;font-size:13px}
+    header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--purple);font-size:25px;line-height:1}
+    .brand-mark{width:43px;height:43px;border-radius:15px 15px 15px 5px;background:linear-gradient(135deg,var(--pink),var(--yellow));display:grid;place-items:center;color:#fff;font-size:24px;box-shadow:0 8px 18px #f06b9a44}
+    .brand small{display:block;font-size:10px;color:#8d8197;letter-spacing:2px;margin-top:5px}
+    nav{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700} nav a:hover{color:var(--pink)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 21px;border-radius:999px;background:var(--pink);color:#fff;font-weight:800;box-shadow:0 8px 20px #f06b9a38;transition:.2s;border:0;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);filter:saturate(1.12)} .btn.secondary{background:#fff;color:var(--purple);border:1px solid #e8dff0;box-shadow:none}
+    .menu-btn{display:none;border:0;background:#f6effa;color:var(--purple);border-radius:12px;padding:9px 13px;font-size:22px}
+    .hero{background:radial-gradient(circle at 10% 20%,#ffe9f0 0,transparent 28%),radial-gradient(circle at 88% 75%,#e8f8f1 0,transparent 30%),var(--cream);padding:76px 0 70px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:55px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #f2e4ee;border-radius:999px;padding:7px 14px;color:var(--purple);font-size:13px;font-weight:800}
+    h1{font-size:clamp(36px,5vw,60px);line-height:1.28;margin:20px 0;color:var(--purple);letter-spacing:-1.5px}
+    h1 em{font-style:normal;color:var(--pink)} .hero p{font-size:18px;color:var(--muted);max-width:550px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{display:flex;align-items:center;gap:12px;margin-top:28px;color:#83788d;font-size:13px}
+    .faces{display:flex;direction:ltr}.faces span{width:31px;height:31px;border:2px solid white;border-radius:50%;margin-left:-8px;background:linear-gradient(135deg,#ffd45e,#f06b9a);display:grid;place-items:center;font-size:14px}
+    .hero-art{position:relative;min-height:420px}.hero-main{position:absolute;inset:10px 35px 15px 25px;border-radius:48% 48% 28px 28px;overflow:hidden;background:#f8dce7;box-shadow:0 25px 60px #542b7b20}
+    .hero-main img{width:100%;height:100%;object-fit:cover;object-position:center}
+    .float-card{position:absolute;background:#fff;border-radius:20px;padding:13px 17px;box-shadow:0 12px 35px #4b2a6320;font-weight:800;color:var(--purple);font-size:13px}
+    .float-card.one{top:35px;right:0}.float-card.two{bottom:25px;left:0}.float-icon{font-size:22px;margin-left:6px}
+    section{padding:82px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 42px}.kicker{color:var(--pink);font-size:13px;font-weight:900;letter-spacing:1px}
+    h2{font-size:clamp(28px,4vw,42px);line-height:1.35;color:var(--purple);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.feature{padding:28px;border:1px solid var(--line);border-radius:23px;background:#fff;box-shadow:0 10px 35px #45245c08}
+    .feature-icon{width:56px;height:56px;border-radius:18px;background:#fff0f5;display:grid;place-items:center;font-size:27px;margin-bottom:17px}.feature:nth-child(2) .feature-icon{background:#fff6d9}.feature:nth-child(3) .feature-icon{background:#e8f8f1}
+    .feature h3{margin:0 0 7px;color:var(--purple);font-size:19px}.feature p{margin:0;color:var(--muted);font-size:14px}
+    .speech{background:linear-gradient(135deg,#f8f0fc,#fff8f5);position:relative;overflow:hidden}
+    .speech-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .speech-panel{background:#fff;border-radius:28px;padding:30px;box-shadow:0 18px 55px #542b7b12}
+    .speech-panel h3{color:var(--purple);font-size:23px;margin:0 0 15px}.check-list{padding:0;margin:0;list-style:none;display:grid;gap:12px}
+    .check-list li{display:flex;gap:10px;align-items:flex-start;color:#5f5869}.check{flex:0 0 25px;width:25px;height:25px;border-radius:50%;background:#e6f7ef;color:#259765;display:grid;place-items:center;font-weight:bold}
+    .steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.step{background:#fff;border:1px solid #eee4f3;border-radius:17px;padding:16px}.step b{display:block;color:var(--purple);font-size:15px}.step small{color:var(--muted)}
+    .speech-copy p{color:var(--muted)} .speech-copy .btn{margin-top:12px}
+    .programs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.program{border-radius:24px;padding:26px;background:#fff;border:1px solid var(--line)}.program .num{font-size:13px;color:var(--pink);font-weight:900}.program h3{color:var(--purple);margin:7px 0}.program p{font-size:14px;color:var(--muted);margin:0}
+    .gallery{background:#fffafc}.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:13px}
+    .gallery-item{overflow:hidden;border-radius:19px;background:#f3eaf7;position:relative}.gallery-item:first-child{grid-column:span 2;grid-row:span 2}.gallery-item:nth-child(5){grid-column:span 2}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.gallery-item:hover img{transform:scale(1.06)}
+    .values{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.value{padding:22px 15px;text-align:center;border-radius:20px;background:var(--cream)}.value span{font-size:28px}.value b{display:block;color:var(--purple);margin-top:5px}
+    .cta{padding:55px 0;background:var(--purple);color:#fff}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{color:#fff;margin:0 0 6px}.cta p{margin:0;color:#e5d9ee}.cta .btn{background:var(--yellow);color:#4b2c69;box-shadow:none}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-card{padding:27px;border:1px solid var(--line);border-radius:23px}.contact-row{display:flex;gap:13px;margin:17px 0;color:var(--muted)}.contact-row span{font-size:22px}
+    form{display:grid;gap:12px}input,textarea,select{font:inherit;padding:13px 15px;border:1px solid #e9e1ee;border-radius:13px;outline:none;background:#fff;width:100%}input:focus,textarea:focus,select:focus{border-color:var(--purple2)}textarea{min-height:110px;resize:vertical}
+    footer{background:#261b32;color:#d9cfe2;padding:32px 0;text-align:center;font-size:13px}footer strong{color:#fff}
+    .whatsapp{position:fixed;bottom:20px;left:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:#20bd69;color:#fff;display:grid;place-items:center;font-size:26px;box-shadow:0 10px 25px #0002}
+    @media(max-width:850px){nav{display:none;position:absolute;top:78px;right:0;left:0;background:#fff;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:12px}nav.open{display:flex}.menu-btn{display:block}.nav>.btn{display:none}.hero-grid,.speech-grid,.contact-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-art{min-height:360px;max-width:550px;width:100%;margin:auto}.features,.programs{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}.values{grid-template-columns:repeat(2,1fr)}.cta-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.features,.programs{grid-template-columns:1fr}.hero-art{min-height:300px}.hero-main{inset:8px 20px 10px}.gallery-grid{grid-auto-rows:130px;gap:8px}.gallery-item:first-child{grid-column:span 2;grid-row:span 2}.steps{grid-template-columns:1fr 1fr}section{padding:62px 0}.brand{font-size:21px}}
+  </style>
+</head>
+<body>
+  <div class="topline">🌸 Rose Academy — طفولة سعيدة، بداية قوية لمستقبل أجمل</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">✿</span><span>ROSE<small>ACADEMY</small></span></a>
+      <nav id="mainNav">
+        <a href="#home">الرئيسية</a><a href="#about">عن الأكاديمية</a><a href="#programs">برامجنا</a><a href="#speech">التخاطب</a><a href="#gallery">معرض الصور</a><a href="#contact">تواصل معنا</a>
+      </nav>
+      <a class="btn" href="#contact">احجزي زيارة</a>
+      <button class="menu-btn" aria-label="فتح القائمة" onclick="document.getElementById('mainNav').classList.toggle('open')">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">🌈 مكان آمن للتعلّم والمرح</span>
+          <h1>كل طفل له <em>حكايته</em>… وإحنا بنساعده يبدع!</h1>
+          <p>في Rose Academy بنؤمن إن كل خطوة صغيرة بتصنع فرق كبير. بنوفر بيئة مليانة حب واكتشاف، وأنشطة تساعد طفلك ينمو ويتعلم بثقة.</p>
+          <div class="hero-actions"><a class="btn" href="#programs">اكتشفي برامجنا ←</a><a class="btn secondary" href="#speech">خدمات التخاطب</a></div>
+          <div class="hero-note"><div class="faces"><span>🌼</span><span>🧸</span><span>🌟</span></div><span>نتعلم باللعب… ونكبر بالحب</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-main"><img src="assets/img-01.webp" alt="طفل من أنشطة Rose Academy"></div>
+          <div class="float-card one"><span class="float-icon">🎨</span>نتعلم ونبدع</div>
+          <div class="float-card two"><span class="float-icon">💗</span>كل طفل مميز</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head"><span class="kicker">أهلًا بيكم في ROSE</span><h2>بنتعلم، بنلعب، وبنكتشف العالم سوا</h2><p>مساحة تشجع الطفل على التعبير عن نفسه، تكوين صداقات، واكتساب مهارات جديدة في جو مليان أمان واهتمام.</p></div>
+        <div class="features">
+          <article class="feature"><div class="feature-icon">🧩</div><h3>تعلم من خلال اللعب</h3><p>أنشطة تفاعلية وألعاب تعليمية تشجع الفضول والتفكير والاستكشاف.</p></article>
+          <article class="feature"><div class="feature-icon">🎨</div><h3>إبداع ومهارات</h3><p>رسم وأشغال يدوية وموسيقى وحركة لتنمية الخيال والمهارات الحركية.</p></article>
+          <article class="feature"><div class="feature-icon">🤝</div><h3>رعاية واهتمام</h3><p>نهتم بالفروق الفردية ونشجع كل طفل على التقدم وفقًا لاحتياجاته.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="speech" id="speech">
+      <div class="container speech-grid">
+        <div class="speech-copy">
+          <span class="kicker">نتواصل بثقة 💬</span><h2>قسم التخاطب وتنمية مهارات التواصل</h2>
+          <p>الكلام والتواصل رحلة، وكل طفل له إيقاعه الخاص. بنبدأ بفهم احتياجات الطفل ونقاط قوته، ثم نضع أهدافًا مناسبة بالتعاون مع الأسرة.</p>
+          <div class="steps">
+            <div class="step"><b>01 — تقييم مبدئي</b><small>التعرف على مهارات التواصل واللغة.</small></div>
+            <div class="step"><b>02 — خطة فردية</b><small>أهداف مناسبة لعمر واحتياج الطفل.</small></div>
+            <div class="step"><b>03 — جلسات تفاعلية</b><small>أنشطة ولعب لتحفيز التواصل.</small></div>
+            <div class="step"><b>04 — متابعة الأسرة</b><small>إرشادات وتمارين منزلية مناسبة.</small></div>
+          </div>
+          <a class="btn" href="#contact">استفسري عن قسم التخاطب</a>
+        </div>
+        <div class="speech-panel">
+          <h3>مجالات بنهتم بيها</h3>
+          <ul class="check-list">
+            <li><span class="check">✓</span><span>تنمية اللغة الاستقبالية والتعبيرية وزيادة الحصيلة اللغوية.</span></li>
+            <li><span class="check">✓</span><span>تدريب مخارج الأصوات ووضوح الكلام حسب التقييم.</span></li>
+            <li><span class="check">✓</span><span>تنمية مهارات الانتباه والاستماع والتبادل في الحوار.</span></li>
+            <li><span class="check">✓</span><span>دعم مهارات التواصل الاجتماعي والطلب والتعبير عن الاحتياجات.</span></li>
+            <li><span class="check">✓</span><span>إرشاد الأسرة لأنشطة بسيطة تساعد على التواصل في البيت.</span></li>
+          </ul>
+          <p style="font-size:12px;color:#8b8293;margin:20px 0 0">تحديد البرنامج المناسب يتم بعد تقييم متخصص، ولا تُعد هذه المعلومات تشخيصًا أو بديلًا عن التقييم المهني.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <div class="container">
+        <div class="section-head"><span class="kicker">برامجنا</span><h2>مساحات مختلفة… لاكتشاف مواهب كتير</h2><p>أنشطة متنوعة تساعد الأطفال على تنمية مهاراتهم خطوة بخطوة.</p></div>
+        <div class="programs">
+          <article class="program"><span class="num">PROGRAM 01</span><h3>🌱 تأسيس وتعليم مبكر</h3><p>الحروف والأرقام والألوان والمفاهيم الأساسية بأساليب مبسطة وتفاعلية.</p></article>
+          <article class="program"><span class="num">PROGRAM 02</span><h3>🗣️ التخاطب وتنمية اللغة</h3><p>جلسات فردية بأهداف واضحة لتنمية التواصل واللغة وفق احتياج كل طفل.</p></article>
+          <article class="program"><span class="num">PROGRAM 03</span><h3>🎭 أنشطة فنية وحركية</h3><p>رسم وتلوين وموسيقى وحركة وأنشطة جماعية لتنمية الإبداع والثقة.</p></article>
+          <article class="program"><span class="num">PROGRAM 04</span><h3>🧠 مهارات معرفية</h3><p>أنشطة للتركيز والذاكرة وحل المشكلات والتصنيف والملاحظة.</p></article>
+          <article class="program"><span class="num">PROGRAM 05</span><h3>💛 مهارات اجتماعية</h3><p>التعاون وانتظار الدور ومشاركة اللعب والتعبير عن المشاعر.</p></article>
+          <article class="program"><span class="num">PROGRAM 06</span><h3>🎉 مناسبات وفعاليات</h3><p>أيام مميزة واحتفالات ومشروعات جماعية تصنع ذكريات جميلة.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head"><span class="kicker">لحظات من يومنا</span><h2>ذكريات Rose Academy</h2><p>لقطات من الأنشطة والاحتفالات والتعلم والمرح داخل الأكاديمية.</p></div>
+        <div class="gallery-grid">
+          <a class="gallery-item" href="assets/img-02.webp" target="_blank"><img loading="lazy" src="assets/img-02.webp" alt="نشاط رمضاني للأطفال"></a>
+          <a class="gallery-item" href="assets/img-01.webp" target="_blank"><img loading="lazy" src="assets/img-01.webp" alt="طفل يعرض نشاطًا تعليميًا"></a>
+          <a class="gallery-item" href="assets/img-03.webp" target="_blank"><img loading="lazy" src="assets/img-03.webp" alt="لقاء مع المعلمة والأطفال"></a>
+          <a class="gallery-item" href="assets/img-04.webp" target="_blank"><img loading="lazy" src="assets/img-04.webp" alt="احتفال للأطفال"></a>
+          <a class="gallery-item" href="assets/img-05.webp" target="_blank"><img loading="lazy" src="assets/img-05.webp" alt="نشاط واحتفال رأس السنة"></a>
+          <a class="gallery-item" href="assets/img-06.webp" target="_blank"><img loading="lazy" src="assets/img-06.webp" alt="واجهة Rose Academy"></a>
+          <a class="gallery-item" href="assets/img-07.webp" target="_blank"><img loading="lazy" src="assets/img-07.webp" alt="مجموعة من الأطفال والمعلمات"></a>
+          <a class="gallery-item" href="assets/img-08.webp" target="_blank"><img loading="lazy" src="assets/img-08.webp" alt="أنشطة تعليمية وفنية"></a>
+          <a class="gallery-item" href="assets/img-09.webp" target="_blank"><img loading="lazy" src="assets/img-09.webp" alt="فعالية للأطفال"></a>
+          <a class="gallery-item" href="assets/img-10.webp" target="_blank"><img loading="lazy" src="assets/img-10.webp" alt="بوستر فعالية Rose Academy"></a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><span class="kicker">قيمنا</span><h2>القيم اللي بنكبر عليها</h2></div>
+        <div class="values">
+          <div class="value"><span>💗</span><b>الحب والاحتواء</b></div><div class="value"><span>🌟</span><b>الثقة بالنفس</b></div>
+          <div class="value"><span>🤗</span><b>الاحترام والتعاون</b></div><div class="value"><span>🌈</span><b>التعلم والاكتشاف</b></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta"><div class="container cta-inner"><div><h2>خلّي بداية طفلك مليانة فرص جميلة</h2><p>تواصل معانا واعرف تفاصيل البرامج ومواعيد الزيارة.</p></div><a class="btn" href="#contact">تواصل مع Rose Academy</a></div></div>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><span class="kicker">إحنا في انتظاركم</span><h2>خلينا نتعرف على طفلك</h2><p>ابعتلنا استفسارك، وفريقنا يقدر يساعدك تعرف البرنامج الأنسب.</p></div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 style="color:var(--purple);margin-top:0">بيانات التواصل</h3>
+            <div class="contact-row"><span>📍</span><div><b>العنوان</b><br>أضف عنوان الأكاديمية هنا</div></div>
+            <div class="contact-row"><span>📞</span><div><b>رقم الهاتف / واتساب</b><br>أضف رقم التواصل هنا</div></div>
+            <div class="contact-row"><span>🕘</span><div><b>مواعيد العمل</b><br>أضف مواعيد العمل هنا</div></div>
+            <p style="font-size:12px;color:#8b8293">استبدل البيانات التجريبية ببيانات الأكاديمية قبل نشر الموقع.</p>
+          </div>
+          <div class="contact-card">
+            <form id="contactForm">
+              <input id="childName" placeholder="اسم الطفل" required>
+              <input id="parentName" placeholder="اسم ولي الأمر" required>
+              <input id="mobile" type="tel" inputmode="tel" placeholder="رقم موبايل ولي الأمر" required>
+              <input id="childAge" placeholder="عمر الطفل" required>
+              <select id="interest"><option value="الاستفسار عن الحضانة">الاستفسار عن الحضانة</option><option value="قسم التخاطب">قسم التخاطب</option><option value="الأنشطة والبرامج">الأنشطة والبرامج</option></select>
+              <textarea id="message" placeholder="اكتب استفسارك هنا..."></textarea>
+              <button class="btn" type="submit">إرسال الاستفسار عبر واتساب</button>
+              <small style="color:#8b8293">يلزم إضافة رقم واتساب الصحيح في كود الموقع لتفعيل الإرسال.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><strong>ROSE ACADEMY</strong><br>نزرع حب التعلم… ونحتفل بكل إنجاز صغير<br>© <span id="year"></span> جميع الحقوق محفوظة</div></footer>
+  <a class="whatsapp" href="#contact" aria-label="تواصل معنا">✆</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      // ضع رقم واتساب الأكاديمية بصيغة دولية، بدون + أو مسافات.
+      const whatsappNumber = "201000000000";
+      const childName = document.getElementById('childName').value.trim();
+      const name = document.getElementById('parentName').value.trim();
+      const mobile = document.getElementById('mobile').value.trim();
+      const age = document.getElementById('childAge').value.trim();
+      const interest = document.getElementById('interest').value;
+      const message = document.getElementById('message').value.trim();
+      const text = `مرحبًا Rose Academy، اسم الطفل: ${childName}. اسم ولي الأمر: ${name}. رقم الموبايل: ${mobile}. عمر الطفل: ${age}. مهتم بـ: ${interest}. ${message}`;
+      if (whatsappNumber === "201000000000") {
+        alert("من فضلك أضف رقم واتساب الأكاديمية في ملف index.html بدل الرقم التجريبي.");
+        return;
+      }
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`, "_blank");
+    });
+  </script>
+</body>
+</html>
